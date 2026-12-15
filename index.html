@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | E-commerce product page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!--------------------------------------DESKTOP HEADER---------------------------------------------------->
+    <header>
+        <div class="desktop_header_left">
+              <h3>sneakers</h3>
+            <ul>
+              <li><a href="">Collections</a></li>
+              <li><a href="">Mens</a></li>
+              <li><a href="">Womens</a></li>
+              <li><a href="">About</a></li>
+              <li><a href="">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="header_right">
+            <button id="cart_click" onclick="Cart();"><i class="fa-solid fa-cart-shopping" style="color:  hsl(219, 9%, 45%);"></i></button>
+            <p id="bubble_desktop"></p>
+            <button><img src="Images/profile.png" alt=""></button>
+          </div>
+    </header>
+
+
+    <!--------------------------------DESKTOP Z-INDEX LARGER IMAGE----------------------------------->
+    <div class="desktop_zIndez"></div>
+        <div id="desktop_zIndex">
+          <div id="zz">
+            <i class="fa-solid fa-x" id="cross"></i><img src="Images/product-1.jpg" id="Z_index_Image" alt="">
+            <p id="arrow_light"><i class="fa-solid fa-angle-left" id="left"></i><i class="fa-solid fa-angle-right" id="right"></i></p>
+          </div>
+          <div id="thumb_main">
+            <div class="pop_thumb"><img src="Images/product-1-thumbnail.jpg" class="thumb" alt=""></div>
+            <div class="pop_thumb"><img src="Images/product-2-thumbnail.jpg" class="thumb" alt=""></div>
+            <div class="pop_thumb"><img src="Images/product-3-thumbnail.jpg" class="thumb" alt=""></div>
+            <div class="pop_thumb"><img src="Images/product-4-thumbnail.jpg" class="thumb" alt=""></div>
+          </div>
+        </div>
+    
+
+
+<!--------------------------------------------MOBILE HEADER------------------------------------------>
+    <div class="mobile_header">
+      <div class="mobile_hedaer_left">
+        <p><i class="fa-solid fa-bars" style="color:  hsl(219, 9%, 45%);" id="bars"></i></p>
+        <h3 id="sn">sneakers</h3>
+      </div>
+
+      <div class="mobile_header_right">
+        <p><i class="fa-solid fa-cart-shopping" style="color:  hsl(219, 9%, 45%);" id="phone_cart"></i></p>
+        <p id="bubble"></p>
+        <p id="mobile_pofile"><img src="Images/profile.png" alt=""></p>
+      </div>
+    </div>
+
+    <!----------------------------------MOBILE NAVIGATION------------------------------------------->
+    <nav id="mobile_navigation">
+      <button type="button" id="nav_btn"><i class="fa-solid fa-x"></i></button>
+
+      <ul>
+        <li><a href="">Collections</a></li>
+        <li><a href="">Men</a></li>
+        <li><a href="">Women</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-------------------------------------------RELATIVE CART---------------------------------------------->
+    <div class="relative_cart">
+        <div class="cart_title">Cart</div>
+
+        <div class="cart_content">
+            <div class="cart_image alls"><img src="Images/product-1-thumbnail.jpg" id="changed_image" alt=""></div>
+            <div>
+              <p id="limited" class="alls">Fall Limited Edition Sneakers</p>
+              
+              <p id="limited_para"  class="alls"><i class="fa-solid fa-dollar-sign"></i><span id="cart_price"></span><span id="times"></span><span id="cart_pro"></span></p>
+            </div>
+            <button class="cart_trash alls" type="button" onclick="Trash();"><i class="fa-solid fa-trash-can" style="color:  hsl(219, 9%, 45%);"></i></button>
+        </div>
+
+        <p id="empty_cart">Your Cart is empty</p>
+
+        <button id="check_Out_btn" class="alls">checkout</button>
+
+      </div>
+
+  <main>
+    <!----------------------------LEFT CONTAINER----------------------------------------------------->
+    <div class="left_container">
+        <div class="productImage" id="Jsback_animation">
+          <div class="arrows">
+            <p><i class="fa-solid fa-angle-left"></i></p>
+            <p><i class="fa-solid fa-angle-right"></i></p>
+          </div>
+        </div>
+
+        <div class="mobileProduct_image">
+          <div id="image_slider">
+            <img src="Images/product-1.jpg" data-scoll_image="125" alt="">
+            <img src="Images/product-2.jpg" data-scoll_image="145" alt="">
+            <img src="Images/product-3.jpg" data-scoll_image="215" alt="">
+            <img src="Images/product-4.jpg" data-scoll_image="305" alt="">
+          </div>
+
+          <div class="arrows">
+              <p><i class="fa-solid fa-angle-left" id="prev"></i></p>
+              <p><i class="fa-solid fa-angle-right" id="next"></i></p>
+            </div>
+        </div>
+
+        <div class="thumbnailImage">
+          <!--set custom attribute on img tag-->
+          <div class="small_image"><img src="Images/product-1-thumbnail.jpg" data-full="Images/product-1.jpg" data-price="125" data-offer="10" alt=""></div>
+          <div class="small_image"><img src="Images/product-2-thumbnail.jpg" data-full="Images/product-2.jpg" data-price="105" data-offer="8" alt=""></div>
+          <div class="small_image"><img src="Images/product-3-thumbnail.jpg" data-full="Images/product-3.jpg" data-price="145" data-offer="22" alt=""></div>
+          <div class="small_image"><img src="Images/product-4-thumbnail.jpg" data-full="Images/product-4.jpg" data-price="115" data-offer="30" alt=""></div>
+        </div>
+    </div>
+
+    <!--------------------------------RIGHT CONTAINER--------------------------------------->
+    <div class="right_container">
+      <h5>SNEAKER COMPANY</h5>
+      <h3>Fall Limited Edition<br>Sneakers</h3>
+      <p id="description">These low-profile sneakers are your perfect casual wear companion. Featuring a 
+      durable rubber outer sole, they will withstand everything the weather can offer.</p>
+
+      <p id="price_show"><i class="fa-solid fa-dollar-sign"></i><span class="product_amount">125</span><span id="percentage_btn">10%</span></p>
+      <p class="cut_amount"></p>
+
+      <div class="expression">
+        <button type="button" class="btn_cont" id="minus_btn"><img src="Images/icon-minus.svg" alt=""></button>
+        <p id="cart_total">0</p>
+        <button type="button" class="btn_cont" id="plus_btn"><img src="Images/icon-plus.svg" alt=""></button>
+      </div>
+
+      <button id="cart_btn"><img src="Images/icon-cart.svg" alt="">&nbsp;&nbsp;&nbsp;<span id="addCart">Add to cart</span></button>
+
+    </div>
+
+
+  </main>
+  
+  <!--<footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>-->
+
+  <script src="page.js">
+
+  </script>
+</body>
+</html>
