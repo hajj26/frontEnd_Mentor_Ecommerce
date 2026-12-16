@@ -52,8 +52,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [solution URL](https://www.frontendmentor.io/solutions/responsive-e-commerce-product-page-Ds4e8Exgut)
+- Live Site URL: [live site URL](https://ecommerce-road.netlify.app/)
 
 ## My process
 
@@ -158,7 +158,7 @@ AI tools i have use  during this project helps me to complete this poject.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- Website - [Haji Abdallah](https://ecommerce-road.netlify.app/)
 - Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
 - WhatsApp - [``hajj@#](+255 656708250)
 
