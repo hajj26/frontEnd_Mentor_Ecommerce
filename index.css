@@ -40,7 +40,7 @@ header {
 
 
 
-@media (min-width:320px) and (max-width:375px) {
+@media (min-width:320px) and (max-width:610px) {
 
     body{
         position: relative;
@@ -364,8 +364,8 @@ header {
 
 
 /*--------------------------------------------------DESKTOP DESIGN-----------------------------------------------*/
-/*Normal desktop btn 1440px-1990px*/
-@media (min-width: 1440px) and (max-width: 1990px){
+/*Normal desktop btn 1025px-1890px*/
+@media (min-width: 1025px) and (max-width: 1890px){
     #mobile_navigation {
         display: none;
     }
